@@ -1,0 +1,17 @@
+{
+  "name": "saltmarsh-house",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Saltmarsh House: concept website for a boutique coastal hotel with room availability and booking.",
+  "main": "server.js",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "dev": "node --watch --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js",
+    "capture": "node tools/capture.mjs",
+    "reset-db": "node -e \"require('fs').rmSync('data',{recursive:true,force:true})\""
+  },
+  "dependencies": { "express": "^5.1.0" },
+  "devDependencies": { "playwright": "^1.50.0" }
+}
