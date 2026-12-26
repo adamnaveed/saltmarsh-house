@@ -31,7 +31,7 @@ def landscape(W, H, sky, sea, sand, house=True, path='x.jpg', sun=(0.72, 0.30)):
         h = rng.uniform(18, 60); lean = rng.uniform(-14, 14)
         d.line([(x, base), (x + lean, base - h)], fill=(110, 120, 80, 160), width=2)
     if house:
-        hx, hy = W * .2, H * .64
+        hx, hy = W * .56, H * .64
         d.rectangle([hx, hy - 70, hx + 190, hy + 10], fill=(246, 243, 236, 255))
         d.polygon([(hx - 12, hy - 70), (hx + 95, hy - 140), (hx + 202, hy - 70)], fill=(52, 66, 78, 255))
         d.rectangle([hx + 150, hy - 150, hx + 168, hy - 110], fill=(52, 66, 78, 255))

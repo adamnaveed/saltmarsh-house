@@ -61,8 +61,9 @@ p { margin: 0 0 1em; }
 .hero .lede { color: var(--navy); font-weight: 500; }
 .search-card { background: var(--shell); border-radius: var(--r); padding: 26px 28px; box-shadow: 0 24px 50px -30px rgba(30, 45, 58, .5); position: relative; top: 50px; }
 .search-card.inline { top: 0; margin-bottom: 40px; }
-.search { display: grid; grid-template-columns: 1fr 1fr 1fr auto; align-items: end; gap: 18px; }
-.search .field { margin: 0; }
+.search { display: flex; flex-wrap: wrap; align-items: flex-end; }
+.search .field { flex: 1 1 180px; margin: 0 18px 0 0; }
+.search .btn { flex: 0 0 auto; }
 
 .section { padding: 100px 0; }
 .page-home .intro-grid { padding-top: 150px; }
@@ -181,7 +182,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--sea); outline: 3
 @media (max-width: 1040px) {
   .main-nav li + li { margin-left: 22px; }
   .room-grid, .exp-grid { grid-template-columns: 1fr 1fr; }
-  .search { grid-template-columns: 1fr 1fr; } .search .btn { grid-column: 1 / -1; }
+  .search .field { flex: 1 1 40%; margin-bottom: 14px; } .search .btn { flex: 1 1 100%; }
   .room-hero, .book-grid, .contact-grid, .about-grid, .auth, .confirm-card, .intro-grid { grid-template-columns: 1fr; }
   .auth-art { display: none; }
   .result { grid-template-columns: 180px 1fr; } .result-price { grid-column: 1 / -1; text-align: left; }
@@ -198,7 +199,8 @@ input:focus, select:focus, textarea:focus { border-color: var(--sea); outline: 3
   .mobile-nav a { display: block; padding: 12px 0; border-bottom: 1px solid var(--line); }
   .hero { padding-top: 60px; } .hero h1 { font-size: 48px; } .hero-copy { padding-bottom: 60px; }
   .search-card { top: 30px; padding: 20px; }
-  .search, .room-grid, .exp-grid, .form-row, .stats-row, .confirm-grid, .foot-grid { grid-template-columns: 1fr; }
+  .search .field { flex: 1 1 100%; margin-right: 0; }
+  .room-grid, .exp-grid, .form-row, .stats-row, .confirm-grid, .foot-grid { grid-template-columns: 1fr; }
   .section { padding: 64px 0; } .page-home .intro-grid { padding-top: 110px; }
   .head-row { display: block; }
   .dusk { padding: 100px 0; } .dusk-quote { font-size: 36px; }
