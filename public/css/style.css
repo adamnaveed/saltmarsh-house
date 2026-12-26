@@ -185,7 +185,7 @@ input:focus, select:focus, textarea:focus { border-color: var(--sea); outline: 3
   .search .field { flex: 1 1 40%; margin-bottom: 14px; } .search .btn { flex: 1 1 100%; }
   .room-hero, .book-grid, .contact-grid, .about-grid, .auth, .confirm-card, .intro-grid { grid-template-columns: 1fr; }
   .auth-art { display: none; }
-  .result { grid-template-columns: 180px 1fr; } .result-price { grid-column: 1 / -1; text-align: left; }
+  .result { display: block; } .result img { height: 220px; margin-bottom: 16px; } .result-price { text-align: left; }
   .foot-grid { grid-template-columns: 1fr 1fr; }
 }
 @media (max-width: 780px) {
@@ -204,7 +204,8 @@ input:focus, select:focus, textarea:focus { border-color: var(--sea); outline: 3
   .section { padding: 64px 0; } .page-home .intro-grid { padding-top: 110px; }
   .head-row { display: block; }
   .dusk { padding: 100px 0; } .dusk-quote { font-size: 36px; }
-  .result { grid-template-columns: 1fr; } .result img { height: 180px; }
+  .result { display: block; padding: 14px; } .result img { height: 180px; margin-bottom: 14px; }
+  .result-price { text-align: left; padding: 0; margin-top: 8px; }
   .panel, .confirm-body { padding: 24px; }
   .acct-head { display: block; }
   .stay-row { flex-wrap: wrap; } .stay-row img { width: 100%; height: 140px; margin: 0 0 12px; }
